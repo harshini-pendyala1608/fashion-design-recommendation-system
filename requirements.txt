@@ -1,0 +1,13 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+cryptography>=42        # MySQL 8 caching_sha2_password authentication
+itsdangerous>=2.1       # signed session cookies
+python-multipart>=0.0.9
+email-validator>=2.1
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+mlxtend>=0.23
+joblib>=1.3
